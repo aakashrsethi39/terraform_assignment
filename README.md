@@ -96,10 +96,6 @@ terraform plan
 terraform apply
 ```
 
-when prompted.
-
----
-
 ## 🗑️ Destroy Infrastructure
 
 ```bash
